@@ -1,0 +1,42 @@
+{
+  "name": "pi-adversarial-review",
+  "version": "0.1.0",
+  "description": "Adversarial code review commands for pi with foreground and background execution.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/san-tian/pi-adversarial-review.git"
+  },
+  "homepage": "https://github.com/san-tian/pi-adversarial-review#readme",
+  "bugs": {
+    "url": "https://github.com/san-tian/pi-adversarial-review/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "code-review",
+    "adversarial-review",
+    "ai"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "pack:check": "npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/adversarial-review/index.ts"
+    ]
+  }
+}
