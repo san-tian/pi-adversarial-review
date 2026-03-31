@@ -2,6 +2,20 @@
 
 A pi package that adds adversarial code review commands inspired by `openai/codex-plugin-cc`, without depending on the Codex backend.
 
+## Quick Install
+
+Install it directly with pi:
+
+```bash
+pi install git:github.com/san-tian/pi-adversarial-review
+```
+
+For a project-local install:
+
+```bash
+pi install -l git:github.com/san-tian/pi-adversarial-review
+```
+
 ## Features
 
 - `/adversarial-review`
