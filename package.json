@@ -31,6 +31,9 @@
   "engines": {
     "node": ">=20.6.0"
   },
+  "dependencies": {
+    "@san-tian/pi-project-paths": "git+https://github.com/san-tian/pi-project-paths.git#v0.1.0"
+  },
   "peerDependencies": {
     "@mariozechner/pi-coding-agent": "*"
   },
